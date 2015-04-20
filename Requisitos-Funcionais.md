@@ -250,16 +250,5 @@
 <td>Ao finalizar a compra, o cliente pode imprimir seu recibo de compra. Ele será o identificador na hora do embarque. </td>
 </table>
 
-<table>
-<tr>
-<td><h5>Identificação:</h5></td>
-<td><h5>Casos de Uso relacionados:</h5></td>
-<td><h5>Descrição:</h5></td>
 
-</tr>
-<tr>
-<td>[RF19] Imprimir voucher</td>
-<td>[UC 19]</td>
-<td>Ao finalizar a compra, o cliente pode imprimir seu recibo de compra. Ele será o identificador na hora do embarque. </td>
-</table>
 </html>
