@@ -33,9 +33,13 @@
 <td> Os dados deverão ser persistidos através do banco de dados MySql. </td>
 </table>
 
+
+<table>
+<tr>
 <td><h5>Identificação:</h5></td>
 <td><h5>Casos de Uso relacionados:</h5></td>
 <td><h5>Descrição:</h5></td>
+
 </tr>
 <tr>
 <td>[NFR03] – Uso da Ferramenta Github</td>
