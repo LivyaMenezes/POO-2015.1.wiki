@@ -5,7 +5,7 @@
 	</head>
 
 
-  A VoeBem é uma empresa nova, mas que tem muita credibilidade em tudo que faz.  Nosso principal objetivo é fornecer segurança a todos os nossos clientes e sempre um atendimento de excelência.E possibilitar aos nossos clientes levá-los aos lugar de seus sonhos.
+  A VoeBem é uma empresa nova, mas que tem muita credibilidade em tudo que faz.  Nosso principal objetivo é fornecer segurança a todos os nossos clientes e sempre um atendimento de excelência.E possibilitar aos nossos clientes levá-los aos lugares dos seus sonhos.
 
 <a href="http://imgur.com/jLETZvz"><img src="http://i.imgur.com/jLETZvz.jpg?1" title="source: imgur.com" /></a>"
 
